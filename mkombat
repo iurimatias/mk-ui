@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run MKombat from any working directory.
+self=$(python3 -c 'import os,sys; print(os.path.dirname(os.path.realpath(sys.argv[1])))' "$0")
+PYTHONPATH="$self" exec python3 -m knuckleshell "$@"
